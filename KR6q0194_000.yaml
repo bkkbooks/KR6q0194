@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0194/j/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 天真毒峰善禪師要語
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J25/J25nB159.xml
+    old_id: J25nB159
+hash: sha256:4f522cbe66571bd4abcdbcfcf8708a56aebfc03e89c3335f143a5b4dac1fd2a8

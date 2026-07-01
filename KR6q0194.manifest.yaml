@@ -1,0 +1,112 @@
+canonical_identifier: bkk:krp/KR6q0194/v1
+canonical_location: https://kanripo.org/bkk/KR6q0194/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 天真毒峰善禪師要語
+  identifiers:
+    alt_id:
+    - J25nB159
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J25/J25nB159.xml
+    old_id: J25nB159
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0194_000.yaml, hash: 'sha256:4f522cbe66571bd4abcdbcfcf8708a56aebfc03e89c3335f143a5b4dac1fd2a8'}
+  - {seq: 1, filename: KR6q0194_001.yaml, hash: 'sha256:c7acacb14f262b7c231ef24e6342cc9e3d417aa58f158c6be8bbc8010c4606d5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0194_001.markers.yaml, hash: 'sha256:2caf74fde0371eb5a16904f9cd0dc0a7a0925929940c049832cfe17223a4584e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0194_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 11575
+  label: 天真毒峰善禪師要語
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0194_J_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0194_J_001-mulu-2
+    span:
+    - body
+    - 442
+    - 442
+  label: 普說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0194_J_001-mulu-3
+    span:
+    - body
+    - 1825
+    - 1825
+  label: 示五羊深禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0194_J_001-mulu-4
+    span:
+    - body
+    - 2117
+    - 2117
+  label: 示本空禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0194_J_001-mulu-5
+    span:
+    - body
+    - 3540
+    - 3540
+  label: 示徒悟玄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0194_J_001-mulu-6
+    span:
+    - body
+    - 3943
+    - 3943
+  label: 囑大川關主
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0194_J_001-mulu-7
+    span:
+    - body
+    - 4928
+    - 4928
+  label: 普說行腳
+  type: mulu
+  level: 1
+hash: sha256:c5f65580bf3bc45be3603ca220d9c0e572143cf9bef5808e6f26855c474ef99b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
