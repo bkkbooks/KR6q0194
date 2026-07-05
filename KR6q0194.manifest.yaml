@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0194_000.yaml, hash: 'sha256:4f522cbe66571bd4abcdbcfcf8708a56aebfc03e89c3335f143a5b4dac1fd2a8'}
-  - {seq: 1, filename: KR6q0194_001.yaml, hash: 'sha256:c7acacb14f262b7c231ef24e6342cc9e3d417aa58f158c6be8bbc8010c4606d5'}
+  - {seq: 1, filename: KR6q0194_001.yaml, hash: 'sha256:f75bb4b3afcefe7379667418eadd99581aa96ee843fbc23e3a38cbb8f07aa4fe'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0194_001.markers.yaml, hash: 'sha256:2caf74fde0371eb5a16904f9cd0dc0a7a0925929940c049832cfe17223a4584e'}
+  - {seq: 0, role: markers, filename: assets/KR6q0194_000.markers.yaml, hash: 'sha256:5fdc2b0828f1c82126a7fe3b2a8e148bf04673bc6de052a4957bed7a86f4bc77'}
+  - {seq: 1, role: markers, filename: assets/KR6q0194_001.markers.yaml, hash: 'sha256:52ac388195e4bb21a2658c63adfad79f962b81f2b5003bf2a13dc655b4f4f877'}
 table_of_contents:
 - ref:
     seq: 1
@@ -106,7 +107,4 @@ table_of_contents:
   label: 普說行腳
   type: mulu
   level: 1
-hash: sha256:c5f65580bf3bc45be3603ca220d9c0e572143cf9bef5808e6f26855c474ef99b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:91100c3dda6f923c19e0d4ef4f59307416587db850976c9e48f19b7ee8e6d54d
